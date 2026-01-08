@@ -1,4 +1,5 @@
 nombre = "lay"
 apellido = "cen"
 
-print("hola " + nombre + " " + apellido )
+saludo = ("hola " + nombre + " " + apellido )
+print(saludo)
